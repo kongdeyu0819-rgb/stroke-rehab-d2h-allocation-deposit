@@ -1,0 +1,1629 @@
+{
+ "date": "2026-12-20",
+ "log": {
+  "Q1": {
+   "query": "(\"debt-for-health\" OR \"debt for health\" OR \"debt-for-development\" OR \"debt swap\" OR \"debt relief\") AND (rehabilitation OR stroke)",
+   "pubmed": {
+    "count": 3,
+    "records": [
+     {
+      "id": "42688228",
+      "title": "Financing the transition: a roadmap for sustaining disease control in low- and middle-income countries after the 2025 contraction in development assistance for health.",
+      "journal": "Frontiers in health services",
+      "year": "2026"
+     },
+     {
+      "id": "41973683",
+      "title": "A survey of student loan burden among United States Chiropractors: Insights on debt, relief, and educational value.",
+      "journal": "PloS one",
+      "year": "2026"
+     },
+     {
+      "id": "40111068",
+      "title": "Empowering Graduates: Strategies and Recommendations for Student Loan Forgiveness and Repayment Solutions in Physical Therapist Education.",
+      "journal": "Physical therapy",
+      "year": "2025"
+     }
+    ]
+   },
+   "europepmc": {
+    "count": 137,
+    "records": [
+     {
+      "id": "42688228",
+      "title": "Financing the transition: a roadmap for sustaining disease control in low- and middle-income countries after the 2025 contraction in development assistance for health.",
+      "journal": "Front Health Serv",
+      "year": "2026"
+     },
+     {
+      "id": "43010739",
+      "title": "Physiotherapy and Exercise-Based Rehabilitation for Mental Health: A Two-Decade Bibliometric Analysis of Global Trends, Thematic Evolution, and the Socioeconomic Vulnerability Gap (2006-2025).",
+      "journal": "Physiother Res Int",
+      "year": "2027"
+     },
+     {
+      "id": "40111068",
+      "title": "Empowering Graduates: Strategies and Recommendations for Student Loan Forgiveness and Repayment Solutions in Physical Therapist Education.",
+      "journal": "Phys Ther",
+      "year": "2025"
+     },
+     {
+      "id": "43011946",
+      "title": "Physical Wellbeing Scavenger Hunt.",
+      "journal": "J Educ Teach Emerg Med",
+      "year": "2026"
+     },
+     {
+      "id": "37331283",
+      "title": "How does debt shape health outcomes for older Americans?",
+      "journal": "Soc Sci Med",
+      "year": "2023"
+     },
+     {
+      "id": "40604810",
+      "title": "Socioeconomic profile and vulnerabilities of people receiving home-based palliative care in Kerala, India.",
+      "journal": "BMC Palliat Care",
+      "year": "2025"
+     },
+     {
+      "id": "42094903",
+      "title": "Application of digital health interventions in the management of economic toxicity in cancer patients: a scoping review.",
+      "journal": "Front Public Health",
+      "year": "2026"
+     },
+     {
+      "id": "39692032",
+      "title": "Nursing Wellness in Academic and Clinical Cardiovascular and Stroke Nursing: A Scientific Statement From the American Heart Association.",
+      "journal": "J Am Heart Assoc",
+      "year": "2025"
+     },
+     {
+      "id": "PPR266588",
+      "title": "Reprieve and Mercy: Debt Relief for the Developing World during Coronavirus",
+      "journal": "",
+      "year": "2021"
+     },
+     {
+      "id": "42719432",
+      "title": "Patient navigation in neuro-oncology: A scoping review of programs supporting patients with CNS tumors.",
+      "journal": "Equity Neurosci",
+      "year": "2026"
+     },
+     {
+      "id": "41262125",
+      "title": "Chronic health conditions and health care affordability issues among U.S. rural and urban adults.",
+      "journal": "J Multimorb Comorb",
+      "year": "2025"
+     },
+     {
+      "id": "42088238",
+      "title": "Health insurance participation may mitigate the health impact of food insecurity among Chinese working-age adults.",
+      "journal": "Front Public Health",
+      "year": "2026"
+     },
+     {
+      "id": "35868814",
+      "title": "Student Debt and Cardiovascular Disease Risk Among U.S. Adults in Early Mid-Life.",
+      "journal": "Am J Prev Med",
+      "year": "2022"
+     },
+     {
+      "id": "36087623",
+      "title": "Disease and debt: Findings from the 2019 Panel Study of Income Dynamics in the United States.",
+      "journal": "Prev Med",
+      "year": "2022"
+     },
+     {
+      "id": "39474638",
+      "title": "Supplementary Private Health Insurance and Household Debt, Health Care Utilization, and Medical Spending Following A Health Shock.",
+      "journal": "Int J Soc Determinants Health Health Serv",
+      "year": "2025"
+     },
+     {
+      "id": "42120100",
+      "title": "Health literacy profiles of people living with type 2 diabetes: a cluster-based approach to inform tailored interventions-the Entred 3 study.",
+      "journal": "BMJ Open Diabetes Res Care",
+      "year": "2026"
+     },
+     {
+      "id": "39110128",
+      "title": "Contribution of Involuntary Job Loss to the Burden of Depressive Symptoms Over Two Decades in a National Study of Aging Adults.",
+      "journal": "J Gerontol B Psychol Sci Soc Sci",
+      "year": "2024"
+     },
+     {
+      "id": "42534548",
+      "title": "The &lt;i&gt;All of Us Evenings with Genetics&lt;/i&gt; Research Program.",
+      "journal": "J Clin Transl Sci",
+      "year": "2026"
+     },
+     {
+      "id": "39496092",
+      "title": "US Nonprofit Hospitals Have Widely Varying Criteria To Decide Who Qualifies For Free And Discounted Charity Care.",
+      "journal": "Health Aff (Millwood)",
+      "year": "2024"
+     },
+     {
+      "id": "42517124",
+      "title": "Digital transformation of home-based care: a narrative review of nursing, technology, and management synergies.",
+      "journal": "Front Public Health",
+      "year": "2026"
+     },
+     {
+      "id": "PPR252574",
+      "title": "Debt Relief with Chinese Characteristics",
+      "journal": "",
+      "year": "2020"
+     },
+     {
+      "id": "37479527",
+      "title": "Lecanemab: Looking Before We Leap.",
+      "journal": "Neurology",
+      "year": "2023"
+     },
+     {
+      "id": "40339142",
+      "title": "The relationship between low social/emotional support and health care affordability among rural and urban residents.",
+      "journal": "J Rural Health",
+      "year": "2025"
+     },
+     {
+      "id": "34706878",
+      "title": "How to capture the individual and societal impacts of syndemics: the lived experience of COVID-19.",
+      "journal": "BMJ Glob Health",
+      "year": "2021"
+     },
+     {
+      "id": "39705655",
+      "title": "Impact of Financial Toxicity on Treatment Adherence and Quality of Life in Pancreatic Cancer.",
+      "journal": "JCO Oncol Pract",
+      "year": "2025"
+     },
+     {
+      "id": "38434947",
+      "title": "Analysis of depression status and influencing factors in middle-aged and elderly patients with chronic diseases.",
+      "journal": "Front Psychol",
+      "year": "2024"
+     },
+     {
+      "id": "35280971",
+      "title": "Housing status, mortgage debt and financial burden as barriers to health among older adults in the U.S.",
+      "journal": "Hous Soc",
+      "year": "2022"
+     },
+     {
+      "id": "33553568",
+      "title": "Social inequalities, debt, and health in the United States.",
+      "journal": "SSM Popul Health",
+      "year": "2021"
+     },
+     {
+      "id": "40703180",
+      "title": "A scoping review of national policies for hierarchical medical system in China since the 2009 health reform.",
+      "journal": "Front Public Health",
+      "year": "2025"
+     },
+     {
+      "id": "37889255",
+      "title": "Realizing the price of academic freedom.",
+      "journal": "Am J Physiol Heart Circ Physiol",
+      "year": "2024"
+     },
+     {
+      "id": "42338544",
+      "title": "Individual socioeconomic position among the general population and economic downturns-related perceived stress, psychological resilience, and wellbeing in Thailand.",
+      "journal": "Front Public Health",
+      "year": "2026"
+     },
+     {
+      "id": "33614415",
+      "title": "Assessment of health infrastructure in tackling COVID-19: A case study of European and American scenario.",
+      "journal": "Mater Today Proc",
+      "year": "2021"
+     },
+     {
+      "id": "38705471",
+      "title": "Plant-Based Diets and Risk of Multimorbidity: The Health and Retirement Study.",
+      "journal": "J Nutr",
+      "year": "2024"
+     },
+     {
+      "id": "38894677",
+      "title": "Student Debt Associated With Entry-Level Athletic Training Education.",
+      "journal": "J Athl Train",
+      "year": "2024"
+     },
+     {
+      "id": "42249452",
+      "title": "From recruitment to regret: a crime script analysis of illegal kidney donation in Pakistan.",
+      "journal": "BMC Med Ethics",
+      "year": "2026"
+     },
+     {
+      "id": "42278781",
+      "title": "Suicide Prevention as a Pillar of Sustainable Mental Health: A Focused Comparative Narrative Review of the Republic of Cyprus and Selected European Countries in the Post-COVID-19 Era.",
+      "journal": "Healthcare (Basel)",
+      "year": "2026"
+     },
+     {
+      "id": "PPR658268",
+      "title": "The Case of Two Recent Recessions – 2008 and 2020: Lessons for the Youth and for the Long-Term Unemployed - Implications for Career & Employment Service Practitioners",
+      "journal": "",
+      "year": "2023"
+     },
+     {
+      "id": "41262960",
+      "title": "Mental health and post-traumatic stress among unprivileged people in the aftermath of COVID-19 pandemic in Southwest Bangladesh: a cross-sectional study.",
+      "journal": "Cogent Ment Health",
+      "year": "2025"
+     },
+     {
+      "id": "34553415",
+      "title": "Association of COVID-19 with lifestyle behaviours and socio-economic variables in Turkey: An analysis of Google Trends.",
+      "journal": "Int J Health Plann Manage",
+      "year": "2022"
+     },
+     {
+      "id": "40315955",
+      "title": "The Association between Medical Debt and Food Insecurity among United States Families with Children.",
+      "journal": "J Pediatr",
+      "year": "2025"
+     },
+     {
+      "id": "41856380",
+      "title": "Association of Chiropractic Colleges Educational Conference and Research Agenda Conference 2026: Connected Care.",
+      "journal": "J Chiropr Educ",
+      "year": "2026"
+     },
+     {
+      "id": "23849243",
+      "title": "The high price of debt: household financial debt and its impact on mental and physical health.",
+      "journal": "Soc Sci Med",
+      "year": "2013"
+     },
+     {
+      "id": "PPR497704",
+      "title": "Small Hands - Big Battles: Challenges Encountered by Indian children and the Approaches Implemented by the Indian Government to Alleviate Them during COVID-19 Pandemic",
+      "journal": "",
+      "year": "2022"
+     },
+     {
+      "id": "28223899",
+      "title": "How to Cure the Sick Health Care System: An Open Letter to President Trump From Leaders in Functional/Integrative/Natural Health and Medicine.",
+      "journal": "Integr Med (Encinitas)",
+      "year": "2017"
+     },
+     {
+      "id": "33983136",
+      "title": "How Academic Medical Centers Can Navigate the Pandemic and Its Aftermath: Solutions for 3 Major Issues.",
+      "journal": "Acad Med",
+      "year": "2021"
+     },
+     {
+      "id": "35394997",
+      "title": "Explainable death toll motion modeling: COVID-19 data-driven narratives.",
+      "journal": "PLoS One",
+      "year": "2022"
+     },
+     {
+      "id": "35194479",
+      "title": "Dynamic common correlated effects of pandemic uncertainty on environmental quality: fresh insights from East-Asia and Pacific countries.",
+      "journal": "Air Qual Atmos Health",
+      "year": "2022"
+     },
+     {
+      "id": "35495070",
+      "title": "Hawai'i Registered Dietitian Nutritionist 2019-2020 Workforce Assessment.",
+      "journal": "Hawaii J Health Soc Welf",
+      "year": "2022"
+     },
+     {
+      "id": "36573160",
+      "title": "Experimental Modeling of Damaging and Protective Hypoxia of the Mammalian Brain.",
+      "journal": "J Evol Biochem Physiol",
+      "year": "2022"
+     },
+     {
+      "id": "39419055",
+      "title": "Global health 2050: the path to halving premature death by mid-century.",
+      "journal": "Lancet",
+      "year": "2024"
+     },
+     {
+      "id": "29461989",
+      "title": "Participants' Experiences of a Sexual Counseling Intervention During Cardiac Rehabilitation: A Nested Qualitative Study Within the CHARMS Pilot Randomized Controlled Trial.",
+      "journal": "J Cardiovasc Nurs",
+      "year": "2018"
+     },
+     {
+      "id": "31065623",
+      "title": "Barriers to the Right to Health Among Patients of a Public Emergency Department After Implementation of the Affordable Care Act.",
+      "journal": "Health Equity",
+      "year": "2019"
+     },
+     {
+      "id": "27348787",
+      "title": "2015 American Academy of Clinical Neuropsychology (AACN) student affairs committee survey of neuropsychology trainees.",
+      "journal": "Clin Neuropsychol",
+      "year": "2016"
+     },
+     {
+      "id": "PPR184560",
+      "title": "Explainable death toll motion modeling: COVID-19 narratives and counterfactuals",
+      "journal": "",
+      "year": "2020"
+     },
+     {
+      "id": "27295187",
+      "title": "Forgiven but not Relieved: US Physician Workforce Consequences of Changes to Public Service Loan Forgiveness.",
+      "journal": "J Gen Intern Med",
+      "year": "2016"
+     },
+     {
+      "id": "36312126",
+      "title": "Corporate social responsibility and workplace health promotion: A systematic review.",
+      "journal": "Front Psychol",
+      "year": "2022"
+     },
+     {
+      "id": "33904697",
+      "title": "Health in Food Systems Policies in India: A Document Review.",
+      "journal": "Int J Health Policy Manag",
+      "year": "2022"
+     },
+     {
+      "id": "32447993",
+      "title": "Beyond Net Worth: Racial Differences in Wealth Portfolios and Black-White Health Inequality across the Life Course.",
+      "journal": "J Health Soc Behav",
+      "year": "2020"
+     },
+     {
+      "id": "21968374",
+      "title": "Economic recession and mental health: an overview.",
+      "journal": "Neuropsychiatr",
+      "year": "2011"
+     },
+     {
+      "id": "PPR607519",
+      "title": "ECB Significant - Bank Risk Profile and COVID-19 Crisis Containment: What Approach in the Transitioning Phase?",
+      "journal": "",
+      "year": "2022"
+     }
+    ]
+   }
+  },
+  "Q2": {
+   "query": "(\"debt-for-health\" OR \"debt for health\" OR \"debt-for-development\" OR \"debt swap\" OR \"debt relief\") AND (\"health financing\" OR \"priority setting\" OR \"resource allocation\" OR \"health system\")",
+   "pubmed": {
+    "count": 13,
+    "records": [
+     {
+      "id": "42984594",
+      "title": "Why women's health financing collapses when donors retreat and interest payments rise.",
+      "journal": "Frontiers in global women's health",
+      "year": "2026"
+     },
+     {
+      "id": "42430376",
+      "title": "Influence of public external debt on government health expenditure: A mixed-methods case study of Senegal.",
+      "journal": "PLOS global public health",
+      "year": "2026"
+     },
+     {
+      "id": "42267481",
+      "title": "From dependency to strategic sovereignty: reframing global health financing in a fragmenting world-lessons from Angola.",
+      "journal": "International health",
+      "year": "2026"
+     },
+     {
+      "id": "40761423",
+      "title": "United States aid cut: alternatives for sustainable financing for health.",
+      "journal": "The Pan African medical journal",
+      "year": "2025"
+     },
+     {
+      "id": "38711129",
+      "title": "Redefining Debt-to-Health, a triple-win health financing instrument in global health.",
+      "journal": "Globalization and health",
+      "year": "2024"
+     },
+     {
+      "id": "38147579",
+      "title": "What medical-legal partnerships can do for trauma patients and trauma care.",
+      "journal": "The journal of trauma and acute care surgery",
+      "year": "2024"
+     },
+     {
+      "id": "36646616",
+      "title": "The 2021 plan for hospital care centralization in Poland - When politics overwhelms the policy process.",
+      "journal": "Health policy (Amsterdam, Netherlands)",
+      "year": "2023"
+     },
+     {
+      "id": "27231543",
+      "title": "Innovative financing for HIV response in sub-Saharan Africa.",
+      "journal": "Journal of global health",
+      "year": "2016"
+     },
+     {
+      "id": "31519086",
+      "title": "Donor and Domestic Financing of Primary Health Care in Low Income Countries.",
+      "journal": "Health systems and reform",
+      "year": "2015"
+     },
+     {
+      "id": "23735738",
+      "title": "How to (or not to) … measure performance against the Abuja target for public health expenditure.",
+      "journal": "Health policy and planning",
+      "year": "2014"
+     },
+     {
+      "id": "19030694",
+      "title": "Are current debt relief initiatives an option for scaling up health financing in beneficiary countries?",
+      "journal": "Bulletin of the World Health Organization",
+      "year": "2008"
+     },
+     {
+      "id": "21250299",
+      "title": "Millennium Development Goals for Health: What Will It Take to Accelerate Progress?",
+      "journal": "",
+      "year": "2006"
+     },
+     {
+      "id": "12740318",
+      "title": "Pro-poor health policies in poverty reduction strategies.",
+      "journal": "Health policy and planning",
+      "year": "2003"
+     }
+    ]
+   },
+   "europepmc": {
+    "count": 449,
+    "records": [
+     {
+      "id": "42688228",
+      "title": "Financing the transition: a roadmap for sustaining disease control in low- and middle-income countries after the 2025 contraction in development assistance for health.",
+      "journal": "Front Health Serv",
+      "year": "2026"
+     },
+     {
+      "id": "40761423",
+      "title": "United States aid cut: alternatives for sustainable financing for health.",
+      "journal": "Pan Afr Med J",
+      "year": "2025"
+     },
+     {
+      "id": "42430376",
+      "title": "Influence of public external debt on government health expenditure: A mixed-methods case study of Senegal.",
+      "journal": "PLOS Glob Public Health",
+      "year": "2026"
+     },
+     {
+      "id": "38711129",
+      "title": "Redefining Debt-to-Health, a triple-win health financing instrument in global health.",
+      "journal": "Global Health",
+      "year": "2024"
+     },
+     {
+      "id": "43155797",
+      "title": "Strengthening pandemic preparedness through universal health coverage: lessons from the WHO pandemic agreement.",
+      "journal": "Global Health",
+      "year": "2026"
+     },
+     {
+      "id": "42984594",
+      "title": "Why women's health financing collapses when donors retreat and interest payments rise.",
+      "journal": "Front Glob Womens Health",
+      "year": "2026"
+     },
+     {
+      "id": "43010739",
+      "title": "Physiotherapy and Exercise-Based Rehabilitation for Mental Health: A Two-Decade Bibliometric Analysis of Global Trends, Thematic Evolution, and the Socioeconomic Vulnerability Gap (2006-2025).",
+      "journal": "Physiother Res Int",
+      "year": "2027"
+     },
+     {
+      "id": "42267481",
+      "title": "From dependency to strategic sovereignty: reframing global health financing in a fragmenting world-lessons from Angola.",
+      "journal": "Int Health",
+      "year": "2026"
+     },
+     {
+      "id": "42166722",
+      "title": "Aid, debt, International Monetary Fund conditionalities and domestic health financing in low- and middle-income countries.",
+      "journal": "Health Policy Plan",
+      "year": "2026"
+     },
+     {
+      "id": "42539399",
+      "title": "Health financing strategies for achieving Universal Health Coverage in low- and middle-income countries: a narrative review.",
+      "journal": "Front Public Health",
+      "year": "2026"
+     },
+     {
+      "id": "PMC13770230",
+      "title": "TICAD9 and the UHC Knowledge Hub: Strengthening Japan-Africa Health Cooperation",
+      "journal": "Int J Health Policy Manag",
+      "year": "2026"
+     },
+     {
+      "id": "41994178",
+      "title": "Can we optimise the TB response amid funding constraints using evidence-based, cost-effective strategies.",
+      "journal": "IJTLD Open",
+      "year": "2026"
+     },
+     {
+      "id": "42095193",
+      "title": "Global Health Implications of US Exit From WHO and Suspension of Aid.",
+      "journal": "Public Health Chall",
+      "year": "2026"
+     },
+     {
+      "id": "42788335",
+      "title": "Implementing innovative financing mechanisms in global health - perspectives of stakeholders from global health organisations: a qualitative study.",
+      "journal": "J Glob Health",
+      "year": "2026"
+     },
+     {
+      "id": "40923392",
+      "title": "Advancing the Lusaka Agenda: the Global Financing Facility's missed opportunities for catalysing sustainable health investment.",
+      "journal": "Glob Health Action",
+      "year": "2025"
+     },
+     {
+      "id": "41366501",
+      "title": "Rethinking global health financing: from philanthropy to public good.",
+      "journal": "Glob Health Res Policy",
+      "year": "2025"
+     },
+     {
+      "id": "41232128",
+      "title": "Global health at a crossroads: training the next generation of global health practitioners for a post-aid era.",
+      "journal": "J Glob Health",
+      "year": "2025"
+     },
+     {
+      "id": "42367027",
+      "title": "Advancing justice and sustainability through health system resilience under economic sanctions.",
+      "journal": "Health Policy Plan",
+      "year": "2026"
+     },
+     {
+      "id": "41066006",
+      "title": "Does public indebtedness matter in the effect of public health expenditure on human longevity in Sub-Saharan Africa countries? Evidence from dynamic panel threshold regression.",
+      "journal": "Health Econ Rev",
+      "year": "2025"
+     },
+     {
+      "id": "35730593",
+      "title": "Growing debt burden in low- and middle-income countries during COVID-19 may constrain health financing.",
+      "journal": "Glob Health Action",
+      "year": "2022"
+     },
+     {
+      "id": "42853843",
+      "title": "Beyond aspiration: An expenditure-based evaluation of progress towards the Abuja Declaration target and implications for domestic health financing in Africa.",
+      "journal": "PLOS Glob Public Health",
+      "year": "2026"
+     },
+     {
+      "id": "41807120",
+      "title": "Aid cut, lives lost: estimating the impact of USAID's withdrawal on maternal mortality in six African countries.",
+      "journal": "Health Policy Plan",
+      "year": "2026"
+     },
+     {
+      "id": "41385027",
+      "title": "Burden or benefit? Unveiling the impact of out-of-pocket health expenditures in Somalia's healthcare system.",
+      "journal": "Health Econ Rev",
+      "year": "2025"
+     },
+     {
+      "id": "39955576",
+      "title": "Global strategies for implementing health financing equity - a state-of-the-art review of political declarations.",
+      "journal": "Int J Equity Health",
+      "year": "2025"
+     },
+     {
+      "id": "38778330",
+      "title": "Advocacy, experience sharing and action planning toward raising additional financing for primary health care: spending more and spending better towards universal health coverage.",
+      "journal": "BMC Proc",
+      "year": "2024"
+     },
+     {
+      "id": "42090423",
+      "title": "Measuring health financing vulnerability due to reductions in official development assistance: A conceptual framework with empirical application across 47 African countries.",
+      "journal": "PLOS Glob Public Health",
+      "year": "2026"
+     },
+     {
+      "id": "41582126",
+      "title": "Strengthening funding and integration for NTD elimination: insights from the 2025 Annual Meeting of National NTD Programme Managers in the WHO African Region.",
+      "journal": "BMC Proc",
+      "year": "2026"
+     },
+     {
+      "id": "41316440",
+      "title": "Enhancing the role of innovative financing in global health.",
+      "journal": "Glob Health Res Policy",
+      "year": "2025"
+     },
+     {
+      "id": "42897695",
+      "title": "Persistent shortfalls in government health expenditure: a decade-long analysis of Abuja 15% target attainment across 52 African countries, 2014-2023.",
+      "journal": "Trop Med Health",
+      "year": "2026"
+     },
+     {
+      "id": "39027392",
+      "title": "Negative effects of high public debt on health systems facing pandemic crisis: Lessons from COVID-19 in Europe to prepare for future emergencies.",
+      "journal": "AIMS Public Health",
+      "year": "2024"
+     },
+     {
+      "id": "42667160",
+      "title": "Urban Versus Rural Differences in Services Requested, Received, and Interest Expressed Among Informal Caregivers of Older U.S. Veterans.",
+      "journal": "J Rural Health",
+      "year": "2026"
+     },
+     {
+      "id": "38214647",
+      "title": "The public mental health revolution must privilege lived experience voices and create alliances with affected communities.",
+      "journal": "World Psychiatry",
+      "year": "2024"
+     },
+     {
+      "id": "41876138",
+      "title": "Trends in government and donor funding for vertical and horizontal community health worker programmes in sub-Saharan Africa.",
+      "journal": "BMJ Glob Health",
+      "year": "2026"
+     },
+     {
+      "id": "38516029",
+      "title": "Addressing the Challenges of Private Hospitals in the Philippines.",
+      "journal": "Health Serv Insights",
+      "year": "2024"
+     },
+     {
+      "id": "41296701",
+      "title": "The Trump presidency: Cascading global shocks on global health.",
+      "journal": "PLOS Glob Public Health",
+      "year": "2025"
+     },
+     {
+      "id": "42180636",
+      "title": "Selective strategic adaptation and structural trade-offs in a public traditional Chinese medicine hospital under China's national performance appraisal: a longitudinal study.",
+      "journal": "Front Health Serv",
+      "year": "2026"
+     },
+     {
+      "id": "40852043",
+      "title": "Breaking barriers, changing paradigms: Africa's radical agenda for HIV sustainability.",
+      "journal": "Front Reprod Health",
+      "year": "2025"
+     },
+     {
+      "id": "40668570",
+      "title": "Projected Health System and Economic Impacts of 2025 Medicaid Policy Proposals.",
+      "journal": "JAMA Health Forum",
+      "year": "2025"
+     },
+     {
+      "id": "41513305",
+      "title": "Global health is in crisis: to reach neglected patients, we need to reimagine medical research.",
+      "journal": "BMJ Glob Health",
+      "year": "2026"
+     },
+     {
+      "id": "41358189",
+      "title": "Can Indonesia achieve universal health coverage? Organisational and financing challenges in implementing the national health insurance system.",
+      "journal": "SSM Health Syst",
+      "year": "2025"
+     },
+     {
+      "id": "40333223",
+      "title": "Routine Immunisation Coverage Shows Signs of Recovery at Global Level Postpandemic, but Important Declines Persist in About 20% of Countries.",
+      "journal": "Vaccines (Basel)",
+      "year": "2025"
+     },
+     {
+      "id": "37962340",
+      "title": "The nature and contribution of innovative health financing mechanisms in the World Health Organization African region: A scoping review.",
+      "journal": "J Glob Health",
+      "year": "2023"
+     },
+     {
+      "id": "PPR554324",
+      "title": "Debt, health and HIV spending after the COVID-19 crisis: Assessing alternatives for relief mechanisms and additional financing through a cross-country macroeconomic study",
+      "journal": "",
+      "year": "2022"
+     },
+     {
+      "id": "PPR719966",
+      "title": "NEGATIVE EFFECTS OF HIGH PUBLIC DEBT FOR HEALTH PLANNING: LESSONS FROM COVID-19 PANDEMIC CRISIS IN EUROPE",
+      "journal": "",
+      "year": "2023"
+     },
+     {
+      "id": "39773287",
+      "title": "Commentary on \"Social protection and the International Monetary Fund: promise versus performance\" by Alexander Kentikelenis and Thomas Stubbs.",
+      "journal": "Global Health",
+      "year": "2025"
+     },
+     {
+      "id": "38253444",
+      "title": "Making development assistance work for Africa: from aid-dependent disease control to the new public health order.",
+      "journal": "Health Policy Plan",
+      "year": "2024"
+     },
+     {
+      "id": "42309536",
+      "title": "Analysis of bilateral development assistance for surgery in low- and middle-income countries: trends, challenges and opportunities.",
+      "journal": "BMJ Glob Health",
+      "year": "2026"
+     },
+     {
+      "id": "43011946",
+      "title": "Physical Wellbeing Scavenger Hunt.",
+      "journal": "J Educ Teach Emerg Med",
+      "year": "2026"
+     },
+     {
+      "id": "41332186",
+      "title": "The impact of official development assistance for health on health outcomes: a rapid systematic review.",
+      "journal": "Health Policy Plan",
+      "year": "2026"
+     },
+     {
+      "id": "32747703",
+      "title": "Achieving HIV targets by 2030: the possibility of using debt relief funds for sustainable HIV treatment in sub-Saharan Africa.",
+      "journal": "J Public Health Policy",
+      "year": "2020"
+     },
+     {
+      "id": "41806081",
+      "title": "Medical Debt and Deferred Care for Physical Health, Mental Health, and Dental Needs Among U.S. Adults.",
+      "journal": "J Gen Intern Med",
+      "year": "2026"
+     },
+     {
+      "id": "41306172",
+      "title": "Sudan's Endless Exodus and the Cruel Geometry of the Refugee Loop.",
+      "journal": "Cureus",
+      "year": "2025"
+     },
+     {
+      "id": "40573980",
+      "title": "Expanded Programme on Immunization (EPI): A Legacy of 50 Years and the Road Ahead.",
+      "journal": "Vaccines (Basel)",
+      "year": "2025"
+     },
+     {
+      "id": "39190658",
+      "title": "Do regional tax incentive policies improve productivity?",
+      "journal": "PLoS One",
+      "year": "2024"
+     },
+     {
+      "id": "35174125",
+      "title": "Analysis of the Impact of External Debt on Health in an Emerging Asian Economy: Does FDI Matter?",
+      "journal": "Front Public Health",
+      "year": "2022"
+     },
+     {
+      "id": "42989379",
+      "title": "Critical unemployment or shortage of the health workforce in West Africa? Unravelling the health labour market puzzle in Guinea, 2024.",
+      "journal": "Hum Resour Health",
+      "year": "2026"
+     },
+     {
+      "id": "41199306",
+      "title": "Exploring individual and structural factors influencing healthcare seeking behavior in the context of the Senegal's Universal Health Coverage program: a multilevel analysis from the ANRS-12399 Soignants Sénégal study.",
+      "journal": "BMC Health Serv Res",
+      "year": "2025"
+     },
+     {
+      "id": "43032701",
+      "title": "Epidemiology and seasonality of respiratory syncytial virus among hospitalized pediatric patients with lower respiratory tract infections in Negeri Sembilan, Malaysia (2017-2024).",
+      "journal": "Front Public Health",
+      "year": "2026"
+     },
+     {
+      "id": "42517124",
+      "title": "Digital transformation of home-based care: a narrative review of nursing, technology, and management synergies.",
+      "journal": "Front Public Health",
+      "year": "2026"
+     },
+     {
+      "id": "40830870",
+      "title": "Synthesising key findings from Indonesia's first civil society-led forum on primary health care: PHC forum, Jakarta, 13-14 November 2023.",
+      "journal": "BMC Proc",
+      "year": "2025"
+     }
+    ]
+   }
+  },
+  "Q3": {
+   "query": "(rehabilitation OR stroke) AND (\"priority setting\" OR \"resource allocation\") AND (\"health financing\" OR \"health expenditure\") AND (gap OR index OR benchmark)",
+   "pubmed": {
+    "count": 3,
+    "records": [
+     {
+      "id": "42072889",
+      "title": "Integrated Model for Evidence-Based Risk Factor Prioritisation and Dynamic Resource Allocation in Hypertension Prevention and Control: A Study Protocol.",
+      "journal": "Healthcare (Basel, Switzerland)",
+      "year": "2026"
+     },
+     {
+      "id": "41299467",
+      "title": "Magnitude of catastrophic health expenditure and its determinants among cancer patients in low and middle-income countries: a systematic review and meta-analysis.",
+      "journal": "BMC health services research",
+      "year": "2025"
+     },
+     {
+      "id": "38267804",
+      "title": "Health Interventions May Have Divergent Impacts on Health and Economic Equity: A Case Study of the Community-Based Hypertension Improvement Project in Ghana.",
+      "journal": "Applied health economics and health policy",
+      "year": "2024"
+     }
+    ]
+   },
+   "europepmc": {
+    "count": 965,
+    "records": [
+     {
+      "id": "42853019",
+      "title": "Addressing non-communicable diseases and injuries through an equity lens: insights from the Cameroon non-communicable disease and injury (NCDI) Poverty Commission.",
+      "journal": "J Glob Health",
+      "year": "2026"
+     },
+     {
+      "id": "43188145",
+      "title": "Spatiotemporal distribution, dynamic evolution, and configurational mechanisms of high-quality healthcare resource allocation in China-evidence from panel QCA and NCA within the TOE framework.",
+      "journal": "Int J Equity Health",
+      "year": "2026"
+     },
+     {
+      "id": "43028678",
+      "title": "Health Financing and Functional Health Expenditure Allocation in Relation to Oral Health: A Longitudinal Ecological Panel Study of EU Member States Between 2016 and 2023.",
+      "journal": "Healthcare (Basel)",
+      "year": "2026"
+     },
+     {
+      "id": "43068061",
+      "title": "Assessing the core capacities of the Togolese health system to deliver universal health coverage.",
+      "journal": "Health Policy Open",
+      "year": "2027"
+     },
+     {
+      "id": "42366412",
+      "title": "Extended cost-effectiveness analysis in global health systems: a scoping review of geographic gaps and research trends.",
+      "journal": "Cost Eff Resour Alloc",
+      "year": "2026"
+     },
+     {
+      "id": "43140662",
+      "title": "Barriers and facilitators of cardiovascular disease prevention in Kenya: A qualitative exploration of stakeholder perspectives.",
+      "journal": "SSM Health Syst",
+      "year": "2026"
+     },
+     {
+      "id": "42986806",
+      "title": "Catastrophic health expenditures and economic burden of end-stage kidney disease among patients receiving hemodialysis or conservative care in Lao PDR.",
+      "journal": "PLOS Glob Public Health",
+      "year": "2026"
+     },
+     {
+      "id": "42318493",
+      "title": "Systematic review of cardiovascular care delivery across health systems in the Asia-Pacific: a regional roadmap for strengthening cardiovascular care.",
+      "journal": "Lancet Reg Health West Pac",
+      "year": "2026"
+     },
+     {
+      "id": "42404321",
+      "title": "Epidemiological Challenges and Health Disparities in the Eastern Mediterranean Region: A Region in Crisis.",
+      "journal": "Ann Glob Health",
+      "year": "2026"
+     },
+     {
+      "id": "41358187",
+      "title": "Financing and purchasing mechanisms of primary health care in Southeast Asia region: Findings from a scoping review.",
+      "journal": "SSM Health Syst",
+      "year": "2025"
+     },
+     {
+      "id": "41464281",
+      "title": "The Reform That Was Never Completed: Why Greece Must Redesign Its Health Financing Architecture.",
+      "journal": "Healthcare (Basel)",
+      "year": "2025"
+     },
+     {
+      "id": "43032685",
+      "title": "Socioeconomic analysis of the in-hospital neurosurgical continuum of care for patients in Nigeria.",
+      "journal": "Front Neurol",
+      "year": "2026"
+     },
+     {
+      "id": "42194464",
+      "title": "The Structural Imbalance and Trajectory of Chinese National Policies on Medical-Preventive Integration: A Three-Dimensional Analysis of Policy Instruments (2015-2025).",
+      "journal": "Healthcare (Basel)",
+      "year": "2026"
+     },
+     {
+      "id": "42332714",
+      "title": "Building resilient primary health care in somalia: integrating noncommunicable disease and mental health interventions for universal health coverage amidst fragility-a health systems analysis and prospective economic review.",
+      "journal": "BMC Health Serv Res",
+      "year": "2026"
+     },
+     {
+      "id": "41896817",
+      "title": "What counts as public health expenditures? A comparative case study of Australia, Canada, and England.",
+      "journal": "BMC Public Health",
+      "year": "2026"
+     },
+     {
+      "id": "42580776",
+      "title": "Economic burden of typhoid among hospitalised children in Kenya.",
+      "journal": "BMJ Glob Health",
+      "year": "2026"
+     },
+     {
+      "id": "42072889",
+      "title": "Integrated Model for Evidence-Based Risk Factor Prioritisation and Dynamic Resource Allocation in Hypertension Prevention and Control: A Study Protocol.",
+      "journal": "Healthcare (Basel)",
+      "year": "2026"
+     },
+     {
+      "id": "42877067",
+      "title": "Implementing Somalia's National Transformation Plan 2025-2029 for health-system reform: a policy and practice review of governance, financing, and institutional readiness.",
+      "journal": "Front Health Serv",
+      "year": "2026"
+     },
+     {
+      "id": "43013519",
+      "title": "Economic evaluations of interventions for the treatment and management of non-communicable diseases in humanitarian contexts: A scoping review.",
+      "journal": "PLOS Glob Public Health",
+      "year": "2026"
+     },
+     {
+      "id": "43031694",
+      "title": "Resource allocation efficiency and population alignment of community health centers: a home-based healthcare perspective.",
+      "journal": "Front Public Health",
+      "year": "2026"
+     },
+     {
+      "id": "41171440",
+      "title": "Governance and policy in global neurosurgery: a scoping review of national and international efforts.",
+      "journal": "Neurosurg Rev",
+      "year": "2025"
+     },
+     {
+      "id": "43144210",
+      "title": "Policies, resource allocation, and interventions for substance use in the Pacific Island Countries/areas: a scoping review.",
+      "journal": "Lancet Reg Health West Pac",
+      "year": "2026"
+     },
+     {
+      "id": "42185907",
+      "title": "A methodological framework for establishing regional disease-specific health research priorities (the RDHRP Framework).",
+      "journal": "Health Res Policy Syst",
+      "year": "2026"
+     },
+     {
+      "id": "PMC13883776",
+      "title": "Mapping the economic burden of stroke across Africa: a scoping review",
+      "journal": "Health Econ Rev",
+      "year": "2026"
+     },
+     {
+      "id": "PMC13729796",
+      "title": "Paving the Way to Universal Health Coverage in Tanzania",
+      "journal": "Int J Health Policy Manag",
+      "year": "2026"
+     },
+     {
+      "id": "41057922",
+      "title": "Strategies for financial protection for patients with cancer or special diseases in the health system: A scoping review.",
+      "journal": "Health Res Policy Syst",
+      "year": "2025"
+     },
+     {
+      "id": "42218255",
+      "title": "Health-system barriers and missed opportunities in cardiovascular care in Sierra Leone: a scoping review.",
+      "journal": "Commun Med (Lond)",
+      "year": "2026"
+     },
+     {
+      "id": "42928222",
+      "title": "Equity in healthcare financing and access to care among vulnerable populations in Africa: a systematic review.",
+      "journal": "BMC Health Serv Res",
+      "year": "2026"
+     },
+     {
+      "id": "42131471",
+      "title": "Strengthening rehabilitation to reduce burn contractures and disability in sub Saharan Africa.",
+      "journal": "Front Rehabil Sci",
+      "year": "2026"
+     },
+     {
+      "id": "40528875",
+      "title": "Challenging inadequate and fragmented primary health care financing: findings from Bangladesh, Indonesia, Maldives, and Nepal.",
+      "journal": "Lancet Reg Health Southeast Asia",
+      "year": "2025"
+     },
+     {
+      "id": "42465648",
+      "title": "Rebalancing health investment across the life course: a high-value age segments framework for aging societies.",
+      "journal": "Front Public Health",
+      "year": "2026"
+     },
+     {
+      "id": "42639069",
+      "title": "From disease-specific control to system-embedded governance: a multidimensional policy design analysis of stroke prevention and stroke center development in China.",
+      "journal": "Front Public Health",
+      "year": "2026"
+     },
+     {
+      "id": "43149328",
+      "title": "Examining multi-level implementation barriers hindering operationalisation of Ghana's national non-communicable diseases strategic plan at the facility level: a qualitative study using the Consolidated Framework for Implementation Research.",
+      "journal": "BMJ Open",
+      "year": "2026"
+     },
+     {
+      "id": "42723865",
+      "title": "Climate-related health risks and payer-specific health expenditure growth: empirical evidence from government, social, and out-of-pocket health expenditure in China.",
+      "journal": "Front Public Health",
+      "year": "2026"
+     },
+     {
+      "id": "41302299",
+      "title": "Oman Vision 2040: A Transformative Blueprint for a Leading Healthcare System with International Standards.",
+      "journal": "Healthcare (Basel)",
+      "year": "2025"
+     },
+     {
+      "id": "42749375",
+      "title": "Alzheimer's disease burden in China (ABC) study: protocol for a nationwide multicentre cross-sectional and prospective cohort study.",
+      "journal": "BMJ Open",
+      "year": "2026"
+     },
+     {
+      "id": "42278795",
+      "title": "Optimizing Budget Allocation for Digital Health Investments Using Metaheuristic Algorithms: A Cost-Impact Analysis for Public Health Systems.",
+      "journal": "Healthcare (Basel)",
+      "year": "2026"
+     },
+     {
+      "id": "42564621",
+      "title": "A descriptive cost comparison of Listening and Spoken Language - South Africa versus traditional Speech-Language Therapy as therapeutic approaches for deaf and hard-of-hearing children in South Africa.",
+      "journal": "J Public Health Afr",
+      "year": "2026"
+     },
+     {
+      "id": "40574271",
+      "title": "Assessing regional disparities and trends in health resource allocation from sub-provincial cities in China.",
+      "journal": "Ann Med",
+      "year": "2025"
+     },
+     {
+      "id": "42351145",
+      "title": "Machine learning-driven prediction of healthcare resource trends and optimal allocation strategies: a data-driven approach.",
+      "journal": "BMC Health Serv Res",
+      "year": "2026"
+     },
+     {
+      "id": "42141421",
+      "title": "Health workforce planning models for older adults in the WHO Eastern Mediterranean Region: a mixed methods systematic review.",
+      "journal": "Hum Resour Health",
+      "year": "2026"
+     },
+     {
+      "id": "42760577",
+      "title": "Beyond physical access: disability-inclusive primary health care as a test of health equity in Sub-Saharan Africa.",
+      "journal": "Int J Equity Health",
+      "year": "2026"
+     },
+     {
+      "id": "42005645",
+      "title": "Enhancing Healthcare Services Quality in a Resource-Limited Country: Perspectives From Cambodia.",
+      "journal": "Health Sci Rep",
+      "year": "2026"
+     },
+     {
+      "id": "43141413",
+      "title": "Direct Cost of Hospitalization and Outcomes of Patients with Acute Cardiovascular Disease: Results from the Kenya Heart Registry.",
+      "journal": "Glob Heart",
+      "year": "2026"
+     },
+     {
+      "id": "42912827",
+      "title": "Temporal Patterns of Multimorbidity Progression Among Inpatients With a Recorded Hypertension Diagnosis Across Three Counties in Rural Henan, China: Retrospective Cohort Study Using Temporal Network Analysis.",
+      "journal": "JMIR Public Health Surveill",
+      "year": "2026"
+     },
+     {
+      "id": "41550028",
+      "title": "Mental health burdens, typhoon and structural health inequities: evidence from a global perspective.",
+      "journal": "Glob Health Action",
+      "year": "2026"
+     },
+     {
+      "id": "42040541",
+      "title": "Trends in rehabilitation needs for neurological disorders in China, 1990-2021: a cross-sectional analysis of the Global Burden of Disease Study 2021.",
+      "journal": "Front Med (Lausanne)",
+      "year": "2026"
+     },
+     {
+      "id": "41927786",
+      "title": "Enhancing financial stability in healthcare through data-driven risk assessments with machine learning.",
+      "journal": "Sci Rep",
+      "year": "2026"
+     },
+     {
+      "id": "42516272",
+      "title": "Global trends in epilepsy and the Chinese experience: Epidemiological transitions, underlying mechanisms, and integrated strategies (1990-2021).",
+      "journal": "Neuroprotection",
+      "year": "2026"
+     },
+     {
+      "id": "42157051",
+      "title": "Cost-effectiveness of (sub)acute rehabilitation services for spinal cord injury: a retrospective cohort analysis.",
+      "journal": "Cost Eff Resour Alloc",
+      "year": "2026"
+     },
+     {
+      "id": "41462357",
+      "title": "Can health poverty alleviation policies simultaneously mitigate current and future medical-related poverty? Evidence from four waves (2011-2018) of the China health and retirement longitudinal study (CHARLS).",
+      "journal": "Arch Public Health",
+      "year": "2025"
+     },
+     {
+      "id": "42812835",
+      "title": "The Kush Drug Epidemic in Sierra Leone: Public Health Implications, Socioeconomic Drivers and Health System Responses.",
+      "journal": "Public Health Chall",
+      "year": "2026"
+     },
+     {
+      "id": "40514216",
+      "title": "Out-of-pocket expenditure and financial risks associated with treatment of chronic kidney disease in Ethiopia: a prospective cohort costing analysis.",
+      "journal": "BMJ Glob Health",
+      "year": "2025"
+     },
+     {
+      "id": "41547904",
+      "title": "Equity in health resource allocation in Guangdong Province, China, from 2013-2021: research based on the Dagum Gini coefficient and exploratory spatial data analysis.",
+      "journal": "Cost Eff Resour Alloc",
+      "year": "2026"
+     },
+     {
+      "id": "41957242",
+      "title": "Forecast analysis of Shanghai medical service demand based on ARIMA model.",
+      "journal": "Sci Rep",
+      "year": "2026"
+     },
+     {
+      "id": "42549021",
+      "title": "Optimizing Intermittent Catheterization Following Spinal Cord Injury: A Narrative Review Using the WHO Health System Building Blocks Framework.",
+      "journal": "Adv Urol",
+      "year": "2026"
+     },
+     {
+      "id": "42292063",
+      "title": "Genres and typologies of standard paediatric service public funding model provisions for speech-language pathology management: A scoping review.",
+      "journal": "Health Policy Open",
+      "year": "2026"
+     },
+     {
+      "id": "42976191",
+      "title": "Resource allocation under uncertainty and equity constraints in Parkinson's disease care: An econometrically grounded machine learning framework.",
+      "journal": "PLoS One",
+      "year": "2026"
+     },
+     {
+      "id": "40034469",
+      "title": "Achieving universal health coverage in India: a scoping review on the requisite public health actions.",
+      "journal": "Front Public Health",
+      "year": "2024"
+     },
+     {
+      "id": "42665334",
+      "title": "Community-based paediatric eye care in low- and middle-income countries: bridging the gap between policy and practice.",
+      "journal": "BMJ Paediatr Open",
+      "year": "2026"
+     }
+    ]
+   }
+  },
+  "Q4": {
+   "query": "(physiotherapist OR physiotherapy) AND (\"health expenditure\" OR \"health financing\") AND (density OR workforce) AND (countries OR cross-national OR global)",
+   "pubmed": {
+    "count": 3,
+    "records": [
+     {
+      "id": "37164365",
+      "title": "Association between inequalities in human resources for health and all cause and cause specific mortality in 172 countries and territories, 1990-2019: observational study.",
+      "journal": "BMJ (Clinical research ed.)",
+      "year": "2023"
+     },
+     {
+      "id": "33985469",
+      "title": "Towards a needs-based design of the physical rehabilitation workforce in South Africa: trend analysis [1990-2017] and a 5-year forecasting for the most impactful health conditions based on global burden of disease estimates.",
+      "journal": "BMC public health",
+      "year": "2021"
+     },
+     {
+      "id": "32823379",
+      "title": "Is Physical Rehabilitation Need Associated With the Rehabilitation Workforce Supply? An Ecological Study Across 35 High-Income Countries.",
+      "journal": "International journal of health policy and management",
+      "year": "2022"
+     }
+    ]
+   },
+   "europepmc": {
+    "count": 388,
+    "records": [
+     {
+      "id": "43115705",
+      "title": "Cardiac rehabilitation in Nepal: Status, barriers, opportunities and a roadmap for equitable secondary prevention.",
+      "journal": "Int J Cardiol Cardiovasc Risk Prev",
+      "year": "2026"
+     },
+     {
+      "id": "42569546",
+      "title": "The Hidden Burden of Parkinson's Disease in Cambodia: A Call to Action.",
+      "journal": "Public Health Chall",
+      "year": "2026"
+     },
+     {
+      "id": "42605515",
+      "title": "Reframing spinal cord injury rehabilitation in fragile contexts: a multi-level systems framework for Lebanon.",
+      "journal": "Glob Health Action",
+      "year": "2026"
+     },
+     {
+      "id": "43034392",
+      "title": "Effectiveness of Health System Interventions to Improve Access to General Healthcare Services for People with Disabilities: A Global Evidence and Gap Map Protocol.",
+      "journal": "Campbell Syst Rev",
+      "year": "2026"
+     },
+     {
+      "id": "42278754",
+      "title": "Examples of Systemic Solutions for Skill-Mix Issues-An Analysis of International Experiences with a Focus on Rural Areas.",
+      "journal": "Healthcare (Basel)",
+      "year": "2026"
+     },
+     {
+      "id": "43101508",
+      "title": "Osteoporosis as a Silent Driver of Fragility Fractures: A Narrative Review of Risk Factors, Management, and Health System Gaps in Nigeria With Comparative Insights From the United Kingdom.",
+      "journal": "Cureus",
+      "year": "2026"
+     },
+     {
+      "id": "PMC13671993",
+      "title": "Prevalence and associated factors of catastrophic health expenditure among adults with chronic pain in an urban slum of Delhi: a community-based cross-sectional study",
+      "journal": "Front Health Serv",
+      "year": ""
+     },
+     {
+      "id": "42491777",
+      "title": "Implementation and Strategies to Support Adoption of the World Heart Federation Roadmap on Cardiac Rehabilitation: A Pathway to Improve Lifelong Cardiovascular Health.",
+      "journal": "Glob Heart",
+      "year": "2026"
+     },
+     {
+      "id": "43169194",
+      "title": "The Kerala model of community-based palliative care: A scoping review of service delivery, implementation strategies, implementation gaps, and transferable lessons.",
+      "journal": "Palliat Care Soc Pract",
+      "year": "2026"
+     },
+     {
+      "id": "42082957",
+      "title": "Regional features in the treatment of Parkinson's disease in the Baltic States compared to Germany.",
+      "journal": "BMC Health Serv Res",
+      "year": "2026"
+     },
+     {
+      "id": "42940545",
+      "title": "Persistent Differences in Reported Inpatient Rehabilitation-Bed Capacity Across 27 European and OECD Countries.",
+      "journal": "Healthcare (Basel)",
+      "year": "2026"
+     },
+     {
+      "id": "42261506",
+      "title": "Orthopaedic Trauma Management in Developing Countries: A Narrative Review of Clinical Practices, Socioeconomic Challenges, and Healthcare Outcomes.",
+      "journal": "Cureus",
+      "year": "2026"
+     },
+     {
+      "id": "42473572",
+      "title": "Access to Parkinson's disease treatments in the Middle East: a multi-national survey of availability, affordability, and utilization patterns.",
+      "journal": "Clin Park Relat Disord",
+      "year": "2026"
+     },
+     {
+      "id": "42923584",
+      "title": "Implementing robotic-assisted therapy in stroke rehabilitation: a structured narrative review of evidence and technology adoption barriers in Indonesia.",
+      "journal": "Front Rehabil Sci",
+      "year": "2026"
+     },
+     {
+      "id": "41331473",
+      "title": "Health-seeking behaviour, health service delivery and its perceived impact among stroke survivors in Sierra Leone: a longitudinal qualitative study embedded in the SISLE project.",
+      "journal": "BMC Health Serv Res",
+      "year": "2025"
+     },
+     {
+      "id": "42141421",
+      "title": "Health workforce planning models for older adults in the WHO Eastern Mediterranean Region: a mixed methods systematic review.",
+      "journal": "Hum Resour Health",
+      "year": "2026"
+     },
+     {
+      "id": "42243777",
+      "title": "How environmental health burdens shape physical activity patterns: age-specific evidence from OECD countries.",
+      "journal": "BMC Public Health",
+      "year": "2026"
+     },
+     {
+      "id": "41626609",
+      "title": "Falls in older adults in sub-Saharan Africa: an urgent call for rehabilitation-centred action.",
+      "journal": "BMJ Public Health",
+      "year": "2026"
+     },
+     {
+      "id": "41293604",
+      "title": "A Comprehensive Review of Hip Fractures in Sub-Saharan Africa: Contextual Challenges, Outcomes, and Pathways to Improved Care.",
+      "journal": "Cureus",
+      "year": "2025"
+     },
+     {
+      "id": "41551202",
+      "title": "Institutional mechanisms excluding rehabilitation from medical education in Central Africa: A mixed-methods case study from Cameroon with implications for WHO regional strategy implementation.",
+      "journal": "Dialogues Health",
+      "year": "2026"
+     },
+     {
+      "id": "PMC13606017",
+      "title": "The State of Neurovascular Surgery in Nigeria: Past, Present, and Future",
+      "journal": "Neurosurg Pract",
+      "year": "2026"
+     },
+     {
+      "id": "42724145",
+      "title": "Recognizing muscle health in healthy aging and non-communicable disease policy: a public health perspective.",
+      "journal": "Front Public Health",
+      "year": "2026"
+     },
+     {
+      "id": "42040653",
+      "title": "Missed opportunities in post-total knee arthroplasty rehabilitation in Indonesia: a narrative review of insurance-driven delays in functional recovery.",
+      "journal": "Front Rehabil Sci",
+      "year": "2026"
+     },
+     {
+      "id": "42130727",
+      "title": "Rehabilitation in Iran's Health System: A Qualitative Inquiry Into Policy Landscape and System Strengthening Pathways.",
+      "journal": "Health Sci Rep",
+      "year": "2026"
+     },
+     {
+      "id": "43050445",
+      "title": "Exploring the potential of digital health innovations to strengthen Nigeria's health system post-U.S. withdrawal from the WHO.",
+      "journal": "PLOS Digit Health",
+      "year": "2026"
+     },
+     {
+      "id": "42612647",
+      "title": "Measuring the composition and availability of human resources for health by sex in 204 countries and territories, 1990-2023, and workforce gaps for universal health coverage: a systematic analysis for the Global Burden of Disease Study 2023.",
+      "journal": "Lancet Public Health",
+      "year": "2026"
+     },
+     {
+      "id": "43017436",
+      "title": "Stroke in Saudi Arabia: epidemiology, prevention, clinical management, and emerging innovations-a narrative review.",
+      "journal": "Front Med (Lausanne)",
+      "year": "2026"
+     },
+     {
+      "id": "41803817",
+      "title": "Factors influencing referrals amongst allied health and medical practitioners managing people with musculoskeletal conditions in Australian primary care.",
+      "journal": "BMC Health Serv Res",
+      "year": "2026"
+     },
+     {
+      "id": "41271803",
+      "title": "Economic burden of long COVID: macroeconomic, cost-of-illness and microeconomic impacts.",
+      "journal": "NPJ Prim Care Respir Med",
+      "year": "2025"
+     },
+     {
+      "id": "42180793",
+      "title": "Cerebral malaria in resource-limited African regions: Diagnostic and therapeutic challenges.",
+      "journal": "Infect Med (Beijing)",
+      "year": "2026"
+     },
+     {
+      "id": "42447838",
+      "title": "Availability and public reimbursement of early breast cancer care across European expert centres: a PORTRAIT from an EUSOMA initiative.",
+      "journal": "Breast",
+      "year": "2026"
+     },
+     {
+      "id": "43035791",
+      "title": "Strengthening obstetric fistula care: an environmental scan of a comprehensive treatment program in Malawi.",
+      "journal": "BMC Health Serv Res",
+      "year": "2026"
+     },
+     {
+      "id": "43086655",
+      "title": "Perceptions of informal stroke caregivers' regarding respite care in Kedah, Malaysia: an exploratory qualitative study.",
+      "journal": "BMC Geriatr",
+      "year": "2026"
+     },
+     {
+      "id": "42900267",
+      "title": "Firm structure, organisational capacity, and employer health insurance provision in Oman: a cross-sectional mediation study.",
+      "journal": "Health Econ Rev",
+      "year": "2026"
+     },
+     {
+      "id": "41920892",
+      "title": "Integrating noncommunicable disease care in a public primary health care facility in North Lebanon: A qualitative study of implementation in a humanitarian crisis.",
+      "journal": "PLOS Glob Public Health",
+      "year": "2026"
+     },
+     {
+      "id": "41561531",
+      "title": "Bridging gaps in breast cancer care: a Breast Cancer Care Quality Index to improve outcomes worldwide.",
+      "journal": "Ecancermedicalscience",
+      "year": "2025"
+     },
+     {
+      "id": "42067836",
+      "title": "Prevalence and aetiology of cerebral palsy among Nigerian children: a systematic review and meta-analysis.",
+      "journal": "BMC Neurol",
+      "year": "2026"
+     },
+     {
+      "id": "42318246",
+      "title": "Global overview of multiple sclerosis care units: an international cross-sectional survey.",
+      "journal": "Front Neurol",
+      "year": "2026"
+     },
+     {
+      "id": "39942462",
+      "title": "Intersectionality of the Gender Wage Gap Among Healthcare Professionals: A Scoping Review.",
+      "journal": "Healthcare (Basel)",
+      "year": "2025"
+     },
+     {
+      "id": "42733749",
+      "title": "Global and Asian regional burden of musculoskeletal disorders from 1990 to 2023.",
+      "journal": "iScience",
+      "year": "2026"
+     },
+     {
+      "id": "42420928",
+      "title": "Socioeconomic determinants of COVID-19 vaccination and mortality: a cross-national path analysis.",
+      "journal": "BMC Public Health",
+      "year": "2026"
+     },
+     {
+      "id": "40514216",
+      "title": "Out-of-pocket expenditure and financial risks associated with treatment of chronic kidney disease in Ethiopia: a prospective cohort costing analysis.",
+      "journal": "BMJ Glob Health",
+      "year": "2025"
+     },
+     {
+      "id": "42174603",
+      "title": "Economic burden of knee replacement, a case of Bushehr, Iran in 2023-2024.",
+      "journal": "Cost Eff Resour Alloc",
+      "year": "2026"
+     },
+     {
+      "id": "42726431",
+      "title": "Lived experiences of parents of children with genetic and neurodevelopmental disorders accessing genetic services in Rwanda: barriers and enablers.",
+      "journal": "J Community Genet",
+      "year": "2026"
+     },
+     {
+      "id": "38315690",
+      "title": "Integrating rehabilitation into health systems: A comparative study of nine middle-income countries using WHO's Systematic Assessment of Rehabilitation Situation (STARS).",
+      "journal": "PLoS One",
+      "year": "2024"
+     },
+     {
+      "id": "41048824",
+      "title": "Stroke in Ghana: A Situational Analysis.",
+      "journal": "Stroke Res Treat",
+      "year": "2025"
+     },
+     {
+      "id": "39844255",
+      "title": "The economic burden of breast cancer in western Iran: a cross-sectional cost-of-illness study.",
+      "journal": "J Health Popul Nutr",
+      "year": "2025"
+     },
+     {
+      "id": "41299369",
+      "title": "The patterns and determinants of healthcare utilisation of older adults in rural Odisha, India - a cross-sectional study.",
+      "journal": "BMC Geriatr",
+      "year": "2025"
+     },
+     {
+      "id": "38456456",
+      "title": "Evaluating health systems' efficiency towards universal health coverage: A data envelopment analysis.",
+      "journal": "Inquiry",
+      "year": "2024"
+     },
+     {
+      "id": "40991527",
+      "title": "Reporting the first minimally invasive spine surgery series in Nigeria: a descriptive single-center retrospective cohort study.",
+      "journal": "PLOS Glob Public Health",
+      "year": "2025"
+     },
+     {
+      "id": "41444597",
+      "title": "Clinical governance and staffing for healthcare quality: perceptions of nurses, doctors, and senior managers at two tertiary hospitals in Jamaica.",
+      "journal": "BMC Health Serv Res",
+      "year": "2025"
+     },
+     {
+      "id": "41808733",
+      "title": "Healthcare career pathways: a case study of strengthening health workforce and empowering marginalised women in Bihar, India.",
+      "journal": "Front Health Serv",
+      "year": "2026"
+     },
+     {
+      "id": "42981444",
+      "title": "Examining the patient- and system-related forces influencing the responsiveness of hip fracture care in Zimbabwe: Findings from an ethnographic study.",
+      "journal": "PLOS Glob Public Health",
+      "year": "2026"
+     },
+     {
+      "id": "35589142",
+      "title": "Estimating the threshold of health workforce densities towards universal health coverage in Africa.",
+      "journal": "BMJ Glob Health",
+      "year": "2022"
+     },
+     {
+      "id": "42148314",
+      "title": "Traumatic brain injury among older adults: urgent need for implementation of specific rehabilitation needs and tailored to low-middle-context.",
+      "journal": "Front Hum Neurosci",
+      "year": "2026"
+     },
+     {
+      "id": "38463610",
+      "title": "Ensuring quality of life in palliative care physiotherapy in developing countries.",
+      "journal": "Front Rehabil Sci",
+      "year": "2024"
+     },
+     {
+      "id": "39741313",
+      "title": "Tackling the primary healthcare workforce crisis: time to talk about health systems and governance-a comparative assessment of nine countries in the WHO European region.",
+      "journal": "Hum Resour Health",
+      "year": "2024"
+     },
+     {
+      "id": "39438055",
+      "title": "Projected health workforce requirements and shortage for addressing the disease burden in the WHO Africa Region, 2022-2030: a needs-based modelling study.",
+      "journal": "BMJ Glob Health",
+      "year": "2024"
+     },
+     {
+      "id": "39761292",
+      "title": "Modelling the health labour market outlook in Kenya: Supply, needs and investment requirements for health workers, 2021-2035.",
+      "journal": "PLOS Glob Public Health",
+      "year": "2025"
+     },
+     {
+      "id": "PMC13673863",
+      "title": "Strengthening primary care with the world health organization’s basic package of interventions for rehabilitation: developing a list of interventions and a clinical resource",
+      "journal": "BMC Prim Care",
+      "year": "2026"
+     }
+    ]
+   }
+  }
+ }
+}

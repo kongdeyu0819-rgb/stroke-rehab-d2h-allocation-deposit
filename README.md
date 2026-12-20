@@ -25,7 +25,7 @@ Reproducing the manuscript's Table 1 requires only the two archived CSVs and Ste
   - `stroke_burden_rates_15countries_gbd2023.csv` — GBD 2023 crude rates per 100,000 for the 15 economies, 2010–2023, all ages, both sexes, no age standardisation: stroke incidence, DALY, YLD and prevalence. This is the demand-side input; it is redistributed here so that the panel can be rebuilt without the full GBD download.
   - `d2h_scenarios.csv` — three scenarios (S1 baseline; S2 pessimistic, unemployment +2pp) on the 2023 anchor year (Step 13).
   - `d2h_dose_response.csv` — dose-response of the Gap to current-health-expenditure injections (0.25–2.0 pp of GDP, observed window) plus exact closure doses δ* (out-of-sample, illustrative only).
-  - `d2h_pt_costing.csv` — physiotherapist-workforce costing against the US density benchmark (71.8 per 100k); PT density is available for 4 of 15 countries, the remainder are labelled as blue-ocean data gaps.
+  - `d2h_pt_costing.csv` — physiotherapist-workforce costing against the US density benchmark (71.8 per 100k) as shipped in v1.0–v1.1; PT density was available for 4 of 15 countries. Superseded by `external_validation/table_s7_workforce_costing.csv` (v1.2.0), which uses the expanded WHO HWF_0021 series (six of 15 economies report a 2023 value; benchmark 71.5 per 100k).
 - `scripts/`
   - `11b_build_gap_15countries.py` — Gap construction on the incidence basis (earlier version).
   - `11c_build_gap_daly.py` — Gap construction on the DALY basis (primary analysis), with a built-in reproduction check. Run: `python scripts/11c_build_gap_daly.py`.
@@ -34,10 +34,11 @@ Reproducing the manuscript's Table 1 requires only the two archived CSVs and Ste
   - `paper3_figures.py` — the three paper figures (design logic; 2023 anchor-year Gap; dose-response).
 - `outputs/` — validation reports for Step 11b, Step 11c and Step 13, including honest-limitation statements.
 - `figures/` — the three publication figures (300 dpi).
+- `external_validation/` — **v1.2.0** add-on: external construct validity of the supply composite against WHO physiotherapist density (85 countries, 2023), workforce costing with the expanded WHO series (Table S7), rank intervals across 14 index specifications (Table S10), and the structured search record. Inputs, code, outputs and a run note are in `external_validation/README.md`; run `python external_validation/external_workforce_validation.py`.
 
 ## Provenance
 
-The aggregate panel was constructed from public sources: GBD 2023 (IHME), WHO Global Health Observatory, World Bank World Development Indicators, and IMF World Economic Outlook. Burden rates are GBD 2023 crude rates for cause = stroke, metric = rate, age = all ages, sex = both; the 15 locations are the ten ASEAN member states plus China, Japan, Korea, and the United States and United Kingdom (the last two enter as reference points at the upper end of the normalisation frame and as the workforce-density benchmark, not as policy targets). WHA79.10 resolution text: World Health Assembly, 23 May 2026.
+The aggregate panel was constructed from public sources: GBD 2023 (IHME), WHO Global Health Observatory, World Bank World Development Indicators, and IMF World Economic Outlook. v1.2.0 adds WHO GHO HWF_0021 (physiotherapists, number) and World Bank SP.POP.TOTL and NY.GDP.PCAP.CD for the external validation and costing. Burden rates are GBD 2023 crude rates for cause = stroke, metric = rate, age = all ages, sex = both; the 15 locations are the ten ASEAN member states plus China, Japan, Korea, and the United States and United Kingdom (the last two enter as reference points at the upper end of the normalisation frame and as the workforce-density benchmark, not as policy targets). WHA79.10 resolution text: World Health Assembly, 23 May 2026.
 
 ## Reproducibility
 
@@ -45,6 +46,7 @@ Random seed **3407** is used throughout the wider programme. The Gap is a panel-
 
 ## Version history
 
+- **1.2.0** — adds `external_validation/`: external validation of the supply composite against WHO physiotherapist density (2023 cross-section, n = 85: Pearson r = 0.717, Spearman rho = 0.845; partial r = 0.372 after adjusting for income), expanded workforce costing (six of 15 economies report a 2023 density; Indonesia is the only priority that can be costed: 188,853 physiotherapists, US$16.05 billion a year, 1.2% of GDP), rank intervals across 14 index specifications, and the structured search record. Authorship adds Dong, Jige as third author. Earlier files are unchanged.
 - **1.1.0** — adds the DALY-basis Gap panel (Step 11c) and the 15-country GBD 2023 rate table, matching the primary analysis of the manuscript. The incidence-basis panel is unchanged and retained as the metric-sensitivity comparator.
 - **1.0.2** — closure-dose coefficient correction (4.0 → 3.0).
 - **1.0.0** — initial deposit.

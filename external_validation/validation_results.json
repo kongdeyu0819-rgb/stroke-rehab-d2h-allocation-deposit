@@ -1,0 +1,54 @@
+{
+  "cross_sections": {
+    "2023": {
+      "n": 85,
+      "pearson": 0.717,
+      "pearson_p": 1.2492811421102112e-14,
+      "spearman": 0.845,
+      "spearman_p": 2.867204571056754e-24,
+      "partial_r": 0.372,
+      "partial_r_p": 0.00045670649247253327,
+      "partial_rho": 0.571,
+      "partial_rho_p": 1.1890827272406884e-08,
+      "pt_median": 22.7,
+      "pt_min": 0.11,
+      "pt_max": 242.4
+    },
+    "2022": {
+      "n": 99,
+      "pearson": 0.71,
+      "pearson_p": 1.9939785148560981e-16,
+      "spearman": 0.819,
+      "spearman_p": 4.309662928038633e-25,
+      "partial_r": 0.354,
+      "partial_r_p": 0.0003222966086681879,
+      "partial_rho": 0.445,
+      "partial_rho_p": 3.899885222510195e-06,
+      "pt_median": 10.2,
+      "pt_min": 0.06,
+      "pt_max": 236.8
+    },
+    "2020": {
+      "n": 95,
+      "pearson": 0.691,
+      "pearson_p": 9.216219192554164e-15,
+      "spearman": 0.832,
+      "spearman_p": 1.673085261237639e-25,
+      "partial_r": 0.254,
+      "partial_r_p": 0.012974643754753202,
+      "partial_rho": 0.416,
+      "partial_rho_p": 2.716375662732357e-05,
+      "pt_median": 11.8,
+      "pt_min": 0.01,
+      "pt_max": 234.5
+    }
+  },
+  "panel": {
+    "n_rows": 1109,
+    "n_countries": 135,
+    "pearson": 0.32,
+    "pearson_p": 7.390300859305154e-28,
+    "spearman": 0.392,
+    "spearman_p": 4.727360443694135e-42
+  }
+}
